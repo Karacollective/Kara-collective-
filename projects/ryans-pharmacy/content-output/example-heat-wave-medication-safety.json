@@ -1,0 +1,27 @@
+{
+  "topic": "Summer heat wave: how extreme heat affects medication storage and effectiveness",
+  "generated_at": "2026-07-20",
+  "posts": [
+    {
+      "platform": "instagram",
+      "hook": "Your medicine cabinet has a heat limit too 🌡️",
+      "body_text": "This week's heat wave isn't just tough on you — it can be tough on your medications. Most prescriptions and OTC meds are meant to be stored below 77°F, and a hot car, sunny windowsill, or un-air-conditioned bathroom can push way past that fast.\n\nA few quick checks: keep meds in a cool, dry spot (not the bathroom cabinet if it gets steamy), never leave them in the car, and if a medication looks or smells different than usual, don't guess — bring it in and we'll take a look.\n\nNot medical advice — stop by or give us a call if you're ever unsure whether your medication is still good to use.",
+      "hashtags": ["#HeatWaveSafety", "#MedicationSafety", "#PharmacyTips", "#StaySafeThisSummer", "#CommunityPharmacy"],
+      "image_prompt": "A bright, clean flat-lay photo of a pill organizer and a few medication bottles (generic, unbranded labels) sitting next to a thermometer showing a high temperature, on a light wood countertop near a sunny window, warm natural lighting, welcoming and editorial rather than clinical."
+    },
+    {
+      "platform": "facebook",
+      "hook": "Quick heads up for anyone managing prescriptions during this heat wave 🌞",
+      "body_text": "With temperatures climbing this week, it's a good time to double check where you're storing your medications. Heat and humidity can affect how well some medications work — so avoid leaving them in the car, near a sunny window, or in a hot bathroom.\n\nIf you're ever not sure whether a medication has been affected by heat, bring it by Ryan's Pharmacy and we're happy to take a look or help you get a replacement. Stay cool out there!\n\nNot medical advice — this is a general safety reminder. Talk to your pharmacist about your specific medications.",
+      "hashtags": ["#RyansPharmacy", "#HeatSafety", "#MedicationTips"],
+      "image_prompt": "A friendly community pharmacist behind the counter handing a small paper bag to a customer, both smiling, warm and approachable lighting, visible sunshine through the front window suggesting a hot summer day outside, realistic lifestyle photography style."
+    },
+    {
+      "platform": "linkedin",
+      "hook": "A less-talked-about summer health risk: medication degradation from heat exposure.",
+      "body_text": "As temperatures rise, community pharmacies see a seasonal uptick in questions about medication storage.\n\nMany common medications are formulated to remain stable within a specific temperature range, typically below 77°F (25°C). Heat waves — and easy-to-overlook storage spots like parked cars or un-cooled rooms — can push medications outside that range, potentially reducing effectiveness.\n\nA simple patient education note for this week: store medications in a cool, dry place, avoid vehicle storage entirely, and consult a pharmacist if a medication's appearance or smell changes.\n\nGeneral awareness only, not clinical guidance for any individual patient.",
+      "hashtags": ["#PublicHealth", "#PharmacyPractice", "#PatientEducation", "#CommunityHealth"],
+      "image_prompt": "A clean, professional photo of a pharmacist reviewing a medication storage guideline sheet at a bright, modern pharmacy counter, neutral and credible tone, soft natural light, no visible drug branding."
+    }
+  ]
+}
